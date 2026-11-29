@@ -1,0 +1,44 @@
+{
+  "rules_note": "Illustrative values only: replace with the proposed nets' effective PCB rules and actual stackup before use.",
+  "clearance_mm": 0.15,
+  "hole_to_copper_mm": 0.2,
+  "hole_to_hole_mm": 0.25,
+  "edge_clearance_mm": 0.25,
+  "guard_mm": 0.002,
+  "sampling_pitch_mm": 0.025,
+  "max_sites": 100000,
+  "label_refs": [],
+  "reservations": [],
+  "profiles": [
+    {
+      "name": "Top_single",
+      "kind": "trace",
+      "layer": "F.Cu",
+      "width_mm": 0.15,
+      "references": [{"layer": "In1.Cu", "net": "GND"}]
+    },
+    {
+      "name": "Inner_pair",
+      "kind": "pair",
+      "layer": "In2.Cu",
+      "width_mm": 0.1,
+      "gap_mm": 0.15,
+      "references": [{"layer": "In1.Cu", "net": "GND"}, {"layer": "In3.Cu", "net": "GND"}]
+    },
+    {
+      "name": "Inner_group",
+      "kind": "group",
+      "layer": "In2.Cu",
+      "widths_mm": [0.15, 0.15, 0.15],
+      "gaps_mm": [0.15, 0.15],
+      "references": [{"layer": "In1.Cu", "net": "GND"}, {"layer": "In3.Cu", "net": "GND"}]
+    },
+    {
+      "name": "Through_via",
+      "kind": "via",
+      "diameter_mm": 0.6,
+      "drill_mm": 0.3,
+      "references": []
+    }
+  ]
+}

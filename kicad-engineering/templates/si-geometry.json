@@ -1,0 +1,45 @@
+{
+  "description": "Replace nets/endpoints and electrical assumptions; fallbacks are declared scenario inputs, not extracted discontinuities",
+  "conductors": [
+    {"net": "/DATA_N", "source": "U1.1", "sink": "U2.1"},
+    {"net": "/DATA_P", "source": "U1.2", "sink": "U2.2"}
+  ],
+  "reference_net": "GND",
+  "sample_pitch_mm": 0.1,
+  "discontinuity_guard_mm": 0.3,
+  "section_pitch_mm": 0.002,
+  "maximum_pair_gap_mm": 0.4,
+  "losses": {
+    "description": "Illustrative conductivity and Dk/Df reference band; replace with characterized materials",
+    "sigma_s_m": 58000000,
+    "reference_hz": 1000000000,
+    "relaxation_low_hz": 1000,
+    "relaxation_high_hz": 1000000000000
+  },
+  "soldermask": {
+    "description": "Illustrative rectangular profile, not factory-extracted data",
+    "epsilon_r": 3.5,
+    "loss_tangent": 0.025,
+    "over_substrate_mm": 0.020,
+    "over_trace_mm": 0.015,
+    "side_mm": 0.015
+  },
+  "fallback": {
+    "planar": {"z_diff_ohm": 90, "ps_per_mm": 6.7},
+    "via": {"z_diff_ohm": 90, "ps_per_mm": 6.7}
+  },
+  "electrical": {
+    "description": "Illustrative differential Thevenin source and receiver; no hardware compliance claim",
+    "source_ohm": 90,
+    "load_ohm": 90,
+    "load_pf": 0,
+    "low_v": -0.8,
+    "high_v": 0.8,
+    "rise_ps": 500,
+    "bit_rate_hz": 480000000,
+    "samples_per_ui": 128,
+    "bits": 512,
+    "seed": 1,
+    "reflection_reference_ohm": 90
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Illustrative stack/propagation only; substitute actual layer depths, effective permittivity or measured delay and package data",
+  "layers": {
+    "F.Cu": {"z_mm": 0, "ps_per_mm": 5.8},
+    "In2.Cu": {"z_mm": 0.3, "ps_per_mm": 6.7},
+    "B.Cu": {"z_mm": 1.6, "ps_per_mm": 5.8}
+  },
+  "board_copper_span_mm": 1.6,
+  "via_ps_per_mm": 6.7,
+  "package_delay_ps": {}
+}

@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.15)
+project(slow_astar LANGUAGES CXX)
+add_library(slow_astar SHARED slow_astar.cpp weighted_wave.cpp)
+target_compile_features(slow_astar PRIVATE cxx_std_17)
+set_target_properties(slow_astar PROPERTIES CXX_EXTENSIONS OFF WINDOWS_EXPORT_ALL_SYMBOLS ON)

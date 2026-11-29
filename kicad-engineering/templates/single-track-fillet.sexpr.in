@@ -1,0 +1,11 @@
+(generated
+  (uuid "${generator_uuid}") (type tuning_pattern) (name "Tuning Pattern") (layer "${layer}")
+  (origin (xy ${x0} ${y0})) (end (xy ${x1} ${y1}))
+  (base_line (pts (xy ${x0} ${y0}) (xy ${x1} ${y1}))) (tuning_mode "single")
+  (initial_side "${side}") (last_netname ${quoted_net}) (last_track_width ${width_mm})
+  (last_status "too_short") (is_time_domain no) (override_custom_rules no)
+  (min_amplitude ${min_amplitude_mm}) (max_amplitude ${max_amplitude_mm}) (min_spacing ${spacing_mm})
+  (corner_radius_percent ${radius_percent}) (single_sided ${single_sided}) (rounded yes)
+  (target_length ${target_mm}) (target_length_min ${target_min_mm}) (target_length_max ${target_max_mm})
+  (target_delay 0) (target_skew 0) (members "${window_track_uuid}")
+)

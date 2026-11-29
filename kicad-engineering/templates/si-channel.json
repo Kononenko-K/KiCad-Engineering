@@ -1,0 +1,18 @@
+{
+  "description": "Synthetic single-ended scenario; replace every electrical assumption with device/channel data",
+  "mode": "single_ended",
+  "source_ohm": 50,
+  "load_ohm": 50,
+  "load_pf": 0,
+  "low_v": 0,
+  "high_v": 2,
+  "rise_ps": 200,
+  "bit_rate_hz": 1000000000,
+  "samples_per_ui": 128,
+  "bits": 512,
+  "seed": 1,
+  "reflection_reference_ohm": 50,
+  "elements": [
+    {"type": "line", "z0_ohm": 50, "delay_ps": 250, "r_ohm": 0, "g_s": 0}
+  ]
+}

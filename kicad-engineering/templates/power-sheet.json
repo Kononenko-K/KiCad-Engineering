@@ -1,0 +1,10 @@
+{
+  "description": "Illustrative coordinates and current; replace with a reviewed net/layer and contacts",
+  "pitch_mm": 0.05,
+  "thickness_mm": 0.035,
+  "rho_ohm_m": 1.724e-8,
+  "solve_timeout_s": 30,
+  "max_cells": 120000,
+  "source": {"xy_mm": [10, 10], "radius_mm": 0.3, "voltage_v": 1},
+  "loads": [{"xy_mm": [15, 10], "radius_mm": 0.3, "current_a": 1}]
+}

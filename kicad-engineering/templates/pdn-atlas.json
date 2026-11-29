@@ -1,0 +1,19 @@
+{
+  "title": "Power distribution — before / after",
+  "cases": [
+    {
+      "label": "VRAIL → selected loads",
+      "stage": "Before",
+      "group": "supply-comparison",
+      "native": "before/native.json",
+      "result": "before/result"
+    },
+    {
+      "label": "VRAIL → selected loads",
+      "stage": "After",
+      "group": "supply-comparison",
+      "native": "after/native.json",
+      "result": "after/result"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source_sha256": "REPLACE_WITH_SHA256_OF_SOURCE_BOARD",
+  "rationale": "Replace this illustrative geometry with a reviewed route plan",
+  "remove": [],
+  "move": [],
+  "routes": [
+    {
+      "net": "/EXAMPLE_SIGNAL",
+      "layer": "In2.Cu",
+      "width": 0.2,
+      "points": [[10, 10], [11, 11], [15, 11]]
+    }
+  ],
+  "vias": [],
+  "zones": []
+}
