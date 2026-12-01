@@ -58,3 +58,7 @@ The original KiCad drawing puts the board outline, layer stack and all twelve fa
 | How do I check what changed after a routing pass? | [Saved-board verification](kicad-engineering/references/verification.md) · [Multilayer DC analysis](kicad-engineering/references/multilayer-pdn.md) |
 
 To use the skill with OpenCode, copy [**`kicad-engineering/`**](kicad-engineering/) into your project's `.opencode/skills/` directory.
+
+## License
+
+The [MIT License](LICENSE) covers the skill instructions, code, templates, documentation, and original [showcase images](showcase/images/), including the board renders and the published image of the fabrication drawing. The installable skill includes a [copy of the license](kicad-engineering/LICENSE).
